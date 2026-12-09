@@ -35,7 +35,7 @@ export default function TabLayout() {
           title: 'Actividades',
           tabBarLabel: 'Inicio',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="home-outline" size={size} color={color} />
+            <Ionicons name="home-outline" size={size} color={color as string} />
           ),
         }}
       />
@@ -45,7 +45,7 @@ export default function TabLayout() {
           title: 'Estadisticas',
           tabBarLabel: 'Estadisticas',
           tabBarIcon: ({ color, size }) => (
-            <Ionicons name="bar-chart-outline" size={size} color={color} />
+            <Ionicons name="bar-chart-outline" size={size} color={color as string} />
           ),
         }}
       />

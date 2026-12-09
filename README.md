@@ -15,7 +15,7 @@ Aplicacion movil para gestionar actividades del trabajo diario, construida con R
 
 ## Requisitos
 
-- Node.js 18+
+- Node.js 22.13+ o 24.3+ (requerido por Expo SDK 58)
 - npm o yarn
 - Expo CLI
 - iOS Simulator (Mac) o Android Emulator
